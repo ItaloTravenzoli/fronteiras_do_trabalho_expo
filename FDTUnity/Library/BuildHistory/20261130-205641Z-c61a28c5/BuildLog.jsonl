@@ -1,0 +1,49 @@
+{"timestamp":"2026-11-30T20:56:41.726009000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Call internal build started callbacks\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:41.727906000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Call internal build started callbacks\",\"depth\":1,\"durationTicks\":19260}"}
+{"timestamp":"2026-11-30T20:56:41.762016000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Preprocess Player\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:41.804131000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Preprocess Player\",\"depth\":1,\"durationTicks\":422000}"}
+{"timestamp":"2026-11-30T20:56:41.804153000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Save scenes before build\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:41.817217000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Save scenes before build\",\"depth\":1,\"durationTicks\":130530}"}
+{"timestamp":"2026-11-30T20:56:41.841427000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Prepare For Build\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:41.842118000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Prepare For Build\",\"depth\":1,\"durationTicks\":7100}"}
+{"timestamp":"2026-11-30T20:56:41.842637000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"ProducePlayerScriptAssemblies\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:43.250621000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Prebuild Cleanup and Recompile\",\"depth\":2}"}
+{"timestamp":"2026-11-30T20:56:43.308401000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Compile scripts\",\"depth\":3}"}
+{"timestamp":"2026-11-30T20:56:44.511258000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Compile scripts\",\"depth\":3,\"durationTicks\":12028280}"}
+{"timestamp":"2026-11-30T20:56:44.511291000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Generate and validate platform script types\",\"depth\":3}"}
+{"timestamp":"2026-11-30T20:56:44.518598000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Generate and validate platform script types\",\"depth\":3,\"durationTicks\":73070}"}
+{"timestamp":"2026-11-30T20:56:44.518610000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Prebuild Cleanup and Recompile\",\"depth\":2,\"durationTicks\":12680520}"}
+{"timestamp":"2026-11-30T20:56:44.519056000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"ProducePlayerScriptAssemblies\",\"depth\":1,\"durationTicks\":26764420}"}
+{"timestamp":"2026-11-30T20:56:44.519500000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Verify Build setup\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:44.534719000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"GetUnityAssemblies\",\"depth\":2}"}
+{"timestamp":"2026-11-30T20:56:44.577452000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"GetUnityAssemblies\",\"depth\":2,\"durationTicks\":427370}"}
+{"timestamp":"2026-11-30T20:56:44.577474000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"GetPlayerAssemblies\",\"depth\":2}"}
+{"timestamp":"2026-11-30T20:56:44.583464000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"GetPlayerAssemblies\",\"depth\":2,\"durationTicks\":59730}"}
+{"timestamp":"2026-11-30T20:56:44.583914000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Check old data build\",\"depth\":2}"}
+{"timestamp":"2026-11-30T20:56:44.679321000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Check old data build\",\"depth\":2,\"durationTicks\":954230}"}
+{"timestamp":"2026-11-30T20:56:44.679340000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Set up scripts only build\",\"depth\":2}"}
+{"timestamp":"2026-11-30T20:56:44.679834000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Set up scripts only build\",\"depth\":2,\"durationTicks\":4830}"}
+{"timestamp":"2026-11-30T20:56:44.679912000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Verify Build setup\",\"depth\":1,\"durationTicks\":1604320}"}
+{"timestamp":"2026-11-30T20:56:44.683775000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Prepare assets for target platform\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:44.686507000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Prepare assets for target platform\",\"depth\":1,\"durationTicks\":27190}"}
+{"timestamp":"2026-11-30T20:56:44.686549000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Prepare splash screen\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:44.689505000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Prepare splash screen\",\"depth\":1,\"durationTicks\":29490}"}
+{"timestamp":"2026-11-30T20:56:44.693143000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Run script only build\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:44.740729000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Run script only build\",\"depth\":1,\"durationTicks\":475850}"}
+{"timestamp":"2026-11-30T20:56:44.740748000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Build scripts DLLs\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:44.741423000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"GetSystemAssemblies\",\"depth\":2}"}
+{"timestamp":"2026-11-30T20:56:44.747913000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"GetSystemAssemblies\",\"depth\":2,\"durationTicks\":64890}"}
+{"timestamp":"2026-11-30T20:56:44.763874000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Build scripts DLLs\",\"depth\":1,\"durationTicks\":231220}"}
+{"timestamp":"2026-11-30T20:56:44.788666000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Postprocess built player\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:44.798982000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Setup incremental player build\",\"depth\":2}"}
+{"timestamp":"2026-11-30T20:56:45.104488000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Setup incremental player build\",\"depth\":2,\"durationTicks\":3055280}"}
+{"timestamp":"2026-11-30T20:56:45.104520000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Incremental player build\",\"depth\":2}"}
+{"timestamp":"2026-11-30T20:56:48.782709000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Incremental player build\",\"depth\":2,\"durationTicks\":36780320}"}
+{"timestamp":"2026-11-30T20:56:48.795505000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Report output files\",\"depth\":2}"}
+{"timestamp":"2026-11-30T20:56:48.811824000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Report output files\",\"depth\":2,\"durationTicks\":163290}"}
+{"timestamp":"2026-11-30T20:56:48.853175000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Postprocess built player\",\"depth\":1,\"durationTicks\":40644090}"}
+{"timestamp":"2026-11-30T20:56:49.129930000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Call Post-Process callbacks\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:49.176400000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Call Post-Process callbacks\",\"depth\":1,\"durationTicks\":464860}"}
+{"timestamp":"2026-11-30T20:56:49.176449000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Launch player\",\"depth\":1}"}
+{"timestamp":"2026-11-30T20:56:49.226559000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Launch player\",\"depth\":1,\"durationTicks\":499170}"}
+{"timestamp":"2026-11-30T20:56:49.226632000Z","thread_id":"140704701055424","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Build player\",\"depth\":0,\"durationTicks\":80807700}"}

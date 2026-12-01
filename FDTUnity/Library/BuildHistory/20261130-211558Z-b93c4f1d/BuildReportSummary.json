@@ -1,0 +1,35 @@
+{
+    "Version": 2,
+    "BuildContentOptions": [
+        "None"
+    ],
+    "BuildManifestHash": "00000000000000000000000000000000",
+    "BuildName": "Fronteiras do Trabalho",
+    "BuildOptions": [
+        "ForceOptimizeScriptCompilation",
+        "Il2CPP",
+        "CompressTextures",
+        "StripDebugSymbols",
+        "ShaderLivelinkSupport",
+        "Development",
+        "AutoRunPlayer",
+        "StrictMode"
+    ],
+    "BuildProfilePath": "Assets/Settings/Build Profiles/Web - Desktop - Development.asset",
+    "BuildResult": 1,
+    "BuildResultName": "Succeeded",
+    "BuildSessionGUID": "b93c4f1d1a75f43cc92bb454214865a6",
+    "BuildStartedAt": "2026-11-30T21:15:58.6565950Z",
+    "BuildType": 1,
+    "BuildTypeName": "Player",
+    "ContentSourceBuildSessionGUID": "00000000000000000000000000000000",
+    "OutputPath": "/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/build/exposicao/fronteiras_exposicao",
+    "Platform": 20,
+    "PlatformName": "WebGL",
+    "Subtarget": 1,
+    "SubtargetName": "1",
+    "TotalErrors": 0,
+    "TotalSizeBytes": 22972,
+    "TotalTimeMs": 253216,
+    "TotalWarnings": 0
+}

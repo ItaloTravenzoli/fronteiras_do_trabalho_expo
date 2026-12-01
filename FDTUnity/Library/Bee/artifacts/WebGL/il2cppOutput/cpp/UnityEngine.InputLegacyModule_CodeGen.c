@@ -1,0 +1,41 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void EmbeddedAttribute__ctor_mD186A3EECAEA1F33E2DF7020B8BB5B7498869351 (void);
+extern void RefSafetyRulesAttribute__ctor_m151599E27DEEB22884EC61292629B3F3A766EBD1 (void);
+extern void Input_get_compositionString_mC9E603E4FB61090827F77A3D509BF3AA0A48C9A9 (void);
+extern void Input_set_simulateTouchEnabled_m71C99475D27CFCB575CCE7A8EF96288228BA0666 (void);
+extern void Input___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_m7D36AE69F9901A4C2116163F72B91D604D5A4473 (void);
+extern void Input__cctor_mCA6574BDBFDB56288587A596048C8237000BEE09 (void);
+extern void Input_get_compositionString_Injected_m665356AF1F1046947B915C82EBEA13EC5C9C2CDA (void);
+static Il2CppMethodPointer s_methodPointers[7] = 
+{
+	EmbeddedAttribute__ctor_mD186A3EECAEA1F33E2DF7020B8BB5B7498869351,
+	RefSafetyRulesAttribute__ctor_m151599E27DEEB22884EC61292629B3F3A766EBD1,
+	Input_get_compositionString_mC9E603E4FB61090827F77A3D509BF3AA0A48C9A9,
+	Input_set_simulateTouchEnabled_m71C99475D27CFCB575CCE7A8EF96288228BA0666,
+	Input___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_m7D36AE69F9901A4C2116163F72B91D604D5A4473,
+	Input__cctor_mCA6574BDBFDB56288587A596048C8237000BEE09,
+	Input_get_compositionString_Injected_m665356AF1F1046947B915C82EBEA13EC5C9C2CDA,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_InputLegacyModule_CodeGenModule;
+const Il2CppCodeGenModule g_UnityEngine_InputLegacyModule_CodeGenModule = 
+{
+	"UnityEngine.InputLegacyModule.dll",
+	7,
+	s_methodPointers,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};

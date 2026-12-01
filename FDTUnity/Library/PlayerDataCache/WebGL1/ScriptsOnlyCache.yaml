@@ -1,0 +1,233 @@
+ScriptsOnlyBuild:
+  usedScripts:
+    Assembly-CSharp.dll:
+    - Fronteiras.GalleryArtwork
+    - Fronteiras.GalleryLayout
+    - Fronteiras.GalleryVisitor
+    Unity.InputSystem.dll:
+    - UnityEngine.InputSystem.Editor.RemoteInputPlayerConnectionEditor
+    - UnityEngine.InputSystem.InputSettings
+    - UnityEngine.InputSystem.InputSystemStateManager
+    - UnityEngine.InputSystem.RemoteInputPlayerConnection
+    UnityEditor.WebGL.Extensions.dll:
+    - UnityEditor.WebGL.WebGLStrippingInfo
+  serializedClasses:
+    Assembly-CSharp:
+    - Fronteiras.ArtworkData
+  methodsToPreserve: []
+  sceneClasses:
+    Assets/Scenes/Galeria.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 43
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 64
+      Script: {instanceID: 0}
+    - Class: 65
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 102
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {fileID: 11500000, guid: 87b94447c32f3456cb507867d7b017d7, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: 78f6c7ba0e374ff2a467402bf42e1111, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: fb5fdb70ae57644aa8d7d37577ed9021, type: 3}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
+    - Class: 143
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+  scriptHashData:
+  - hash:
+      serializedVersion: 2
+      Hash: bf3eda8148c7406f6fa1d842da403bb4
+    assemblyName: Assembly-CSharp
+    namespaceName: Fronteiras
+    className: GalleryArtwork
+  - hash:
+      serializedVersion: 2
+      Hash: 3074afe1b03a0fb081e176a4ef1b9d09
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: InputActionAssetEditor
+  - hash:
+      serializedVersion: 2
+      Hash: 8ed5daadd237bb82e132790f75ffccaf
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: PlayerInputEditor
+  - hash:
+      serializedVersion: 2
+      Hash: 9b7d0decbe2d552ec5554d5c99d3fc19
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: InputActionsEditorWindow
+  - hash:
+      serializedVersion: 2
+      Hash: 65428ae27efbd847663b395d609493c1
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: TouchSimulationEditor
+  - hash:
+      serializedVersion: 2
+      Hash: 6cf63e9dc888f92a3672d2e4db631c8e
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: PlayerInputManagerEditor
+  - hash:
+      serializedVersion: 2
+      Hash: ac5031512aa91acbb9ca742f227abcab
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem
+    className: InputSystemObject
+  - hash:
+      serializedVersion: 2
+      Hash: 81c1c7afa493aa4781367e1eb8278c1b
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: InputDeviceDebuggerWindow
+  - hash:
+      serializedVersion: 2
+      Hash: 0b8492533acd7cd51d8a51d3d5db1db3
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: InputStateWindow
+  - hash:
+      serializedVersion: 2
+      Hash: add796d19e2ba843aa506bceab05e9bf
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: InputDebuggerWindow
+  - hash:
+      serializedVersion: 2
+      Hash: e1770e07eeb3f03d25fc5a6411e2f31c
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem
+    className: InputActionAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 86344100c716167fb86137c127ca9eee
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: InputActionImporterEditor
+  - hash:
+      serializedVersion: 2
+      Hash: 90b41c926d9d6c40d6afe7391a319987
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem
+    className: PlayerInput
+  - hash:
+      serializedVersion: 2
+      Hash: b35ebf7f938ab56f6fb86fb46b60675e
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem
+    className: PlayerInputManager
+  - hash:
+      serializedVersion: 2
+      Hash: 69407db03ee9fed6bb8bed1010c3582b
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem
+    className: InputSystemStateManager
+  - hash:
+      serializedVersion: 2
+      Hash: 93efcd03160697a9a4a6284913ffcb67
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.XR
+    className: TrackedPoseDriver
+  - hash:
+      serializedVersion: 2
+      Hash: 97362e48888f048a954c24d46969d926
+    assemblyName: Assembly-CSharp
+    namespaceName: Fronteiras
+    className: GalleryVisitor
+  - hash:
+      serializedVersion: 2
+      Hash: 54d32ebd451f09ca5a6b7736e98bd85b
+    assemblyName: Assembly-CSharp
+    namespaceName: Fronteiras
+    className: GalleryLayout
+  - hash:
+      serializedVersion: 2
+      Hash: 4c368a726be53e3f9d99ff013b5eba88
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem
+    className: InputSettings
+  - hash:
+      serializedVersion: 2
+      Hash: 33eb495d99aa9bea4dbe8b4c4e02c7bb
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem
+    className: InputActionReference
+  - hash:
+      serializedVersion: 2
+      Hash: e63fe08659e7e4647a51098c666f8845
+    assemblyName: Unity.InputSystem
+    namespaceName: 
+    className: DownloadableSample
+  - hash:
+      serializedVersion: 2
+      Hash: bc75926bfd3609757f7bf33ff766f026
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.EnhancedTouch
+    className: TouchSimulation
+  - hash:
+      serializedVersion: 2
+      Hash: 80797e6ff9fd468451bb84ad6bb4a655
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: RemoteInputPlayerConnectionEditor
+  - hash:
+      serializedVersion: 2
+      Hash: 90cf308600fb4aeb677786843453ec55
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem
+    className: RemoteInputPlayerConnection
+  - hash:
+      serializedVersion: 2
+      Hash: aed304ad9d7678e460fb769d648209c5
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: InputActionDebuggerWindow
+  - hash:
+      serializedVersion: 2
+      Hash: f48d488640cea12888eb2f685e2871ad
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: AdvancedDropdownWindow
+  - hash:
+      serializedVersion: 2
+      Hash: abcfeaf32771a96366d91b608e7c275d
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.HID.Editor
+    className: HIDDescriptorWindow
+  platform: 20
+  scenePathNames:
+  - Assets/Scenes/Galeria.unity
+  nativeClasses: 090000001c000000810000000d000000c0a21927150000001b0000001200000000000000730000000b0000003700000030000000d5000000310000007e0000000f1baa530a05df37130000007bce860a4e000000820000001e0000006200000005000000930000002c010000060000005e000000740000002f0000008d000000c400000059000000400000000400000001000000410000008f0000000200000068000000510000009d000000210000002b00000080000000380000001400000019000000080000007200000003000000b40000006600000017000000i
+  playerPath: /Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/build/exposicao/fronteiras_exposicao

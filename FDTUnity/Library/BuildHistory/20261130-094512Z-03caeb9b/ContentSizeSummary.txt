@@ -1,0 +1,31 @@
+-------------------------------------------------------------------------------
+Build Report - Content Size Statistics
+Note: this shows uncompressed sizes.  Actual sizes may be smaller because of Unity Archive compression.
+Serialized File count                      3
+Resource file count                        0
+Object count                             763
+Serialized Files                     125.3 mb	 100.0%
+Serialized Files Headers              23.6 kb	   0.0%
+Resource data (Texture,Audio...)       0.0 bytes	   0.0%
+Total build size                     125.3 mb
+
+Largest Types:
+   124.7 mb	  99.5% Texture2D
+
+Largest Assets:
+    11.3 mb	   9.0% Assets/Obras/obra_1.png
+    11.3 mb	   9.0% Assets/Obras/obra_8.png
+    11.3 mb	   9.0% Assets/Obras/obra_11_5.png
+    11.3 mb	   9.0% Assets/Obras/obra_11_2.png
+    11.3 mb	   9.0% Assets/Obras/obra_11_3.png
+    11.3 mb	   9.0% Assets/Obras/obra_11_4.png
+    11.3 mb	   9.0% Assets/Obras/obra_11_1.png
+     9.0 mb	   7.2% Assets/Obras/obra_5.png
+     9.0 mb	   7.2% Assets/Obras/obra_12.png
+     9.0 mb	   7.2% Assets/Obras/obra_6.png
+     3.5 mb	   2.8% Assets/Obras/obra_9_1.png
+     3.5 mb	   2.8% Assets/Obras/obra_4.png
+     3.5 mb	   2.8% Assets/Obras/obra_9_2.png
+     3.5 mb	   2.8% Assets/Obras/obra_10.png
+     1.5 mb	   1.2% Assets/Obras/obra_2.png
+-------------------------------------------------------------------------------

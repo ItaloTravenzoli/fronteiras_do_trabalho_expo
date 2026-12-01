@@ -1,0 +1,17 @@
+﻿Parede;Posição;ID interno;Título;Artista;Tipo;Arquivo original;Asset;Pixels;Status;URL padrão / caminho no servidor
+Esquerda;1;1;Tour galeria Engrenagem do Verso;Reinaldo Toscano;Link externo;01 Tour galeria Engrenagem do Verso_Reinaldo Toscano.png;Assets/Obras/obra_1.png;2481×3508;URL pendente;
+Esquerda;2;2;Reflexão e Refração por meio de Programação de Algoritmos de Computação Gráfica 3D e Arte Digital em 3D;Jorge Franco;Link externo;02 Reflexão e Refração por meio de Programação de Algoritmos de Computação Gráfica 3D e Arte Digital em 3D_Jorge Franco.png;Assets/Obras/obra_2.png;798×497;URL pendente;
+Esquerda;3;3;Trabalho ad infinitum;Hillary Mascena;Áudio MP3;03 Trabalho ad infinitum _Hillary Mascena.png;Assets/Obras/obra_3.png;512×512;Mídia pendente;audio/03.mp3
+Esquerda;4;4;Corpo d’Água Marajoara;Alba Vieira;Vídeo MP4;04 Corpo d’Água Marajoara_Alba Vieira.png;Assets/Obras/obra_4.png;1280×720;Mídia pendente;videos/04.mp4
+Esquerda;5;5;Corpo-algorritmo;Ana Claudia Marra;Vídeo MP4;05 Corpo-algorritmo_Ana Claudia Marra.png;Assets/Obras/obra_5.png;4000×2250;Mídia pendente;videos/05.mp4
+Esquerda;6;6;Corpo-Fragmento;Ana Claudia Marra;Vídeo MP4;06 Corpo-Fragmento_Ana Claudia Marra_Ana Claudia Marra.png;Assets/Obras/obra_6.png;3000×1688;Mídia pendente;videos/06.mp4
+Esquerda;7;8;Mydzé;Juma Pariri;Imagem;08 Mydzé_Juma Pariri.png;Assets/Obras/obra_8.png;3508×4961;Imagem incluída;
+Esquerda;8;9.1;Dafne;Paula Mastroberti;Vídeo MP4;09.1 Dafne_Paula Mastroberti.png;Assets/Obras/obra_9_1.png;1280×720;Mídia pendente;videos/09.1.mp4
+Esquerda;9;9.2;Penélope Bloom;Paula Mastroberti;Vídeo MP4;09.2 Penélope Bloom_Paula Mastroberti.png;Assets/Obras/obra_9_2.png;1280×720;Mídia pendente;videos/09.2.mp4
+Esquerda;10;10;Quando meu coração virou rio;Marlaina Roriz;Vídeo MP4;10 Quando meu coração virou rio_Marlaina Roriz.png;Assets/Obras/obra_10.png;1280×720;Mídia pendente;videos/10.mp4
+Direita;1;12;O homem e a maquina;Anna Flávia Augusto;Imagem;12 O homem e a maquina_Anna Flávia Augusto.png;Assets/Obras/obra_12.png;6000×3375;Imagem incluída;
+Direita;2;11.1;Afrofuturisticamente;Cristiano Moreira;Imagem;11.1 Afrofuturisticamente_Cristiano Moreira.png;Assets/Obras/obra_11_1.png;2480×3509;Imagem incluída;
+Direita;3;11.2;Kemetimagination;Cristiano Moreira;Imagem;11.2 Kemetimagination_Cristiano Moreira.png;Assets/Obras/obra_11_2.png;2480×3509;Imagem incluída;
+Direita;4;11.3;Kimbyambya - Borboletas de Mariana;Cristiano Moreira;Imagem;11.3 Kimbyambya - Borboletas de Mariana_Cristiano Moreira.png;Assets/Obras/obra_11_3.png;3509×2480;Imagem incluída;
+Direita;5;11.4;Mukongotech;Cristiano Moreira;Imagem;11.4 Mukongotech_Cristiano Moreira.png;Assets/Obras/obra_11_4.png;2480×3509;Imagem incluída;
+Direita;6;11.5;Os noivos frutos entardecer Minas;Cristiano Moreira;Imagem;11.5 Os noivos frutos entardecer Minas_Cristiano Moreira.png;Assets/Obras/obra_11_5.png;2480×3509;Imagem incluída;

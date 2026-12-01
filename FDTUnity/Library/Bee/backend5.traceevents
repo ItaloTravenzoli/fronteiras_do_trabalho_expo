@@ -1,0 +1,721 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1796032057179456, "dur":59, "ph":"X", "name": "IPC_Client_InitializeAndConnectToParent",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796032057179700, "dur":68391, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796032057248121, "dur":269, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796032057248422, "dur":70, "ph":"X", "name": "Tundra",  "args": { "detail":"PrepareNodes" }}
+,{ "pid":12345, "tid":0, "ts":1796032057248492, "dur":188, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796032057248961, "dur":53, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"IL2CPP_CodeGen /Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/il2cpp_conv_vs0t.traceevents" }}
+,{ "pid":12345, "tid":0, "ts":1796032057250103, "dur":61, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/i0olc3x0jsbp.o" }}
+,{ "pid":12345, "tid":0, "ts":1796032057250600, "dur":68, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/fpynwkqfs6sc.o" }}
+,{ "pid":12345, "tid":0, "ts":1796032057250712, "dur":56, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/r0vrr79rqwww.o" }}
+,{ "pid":12345, "tid":0, "ts":1796032057251080, "dur":61, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/kc6niskcirub.o" }}
+,{ "pid":12345, "tid":0, "ts":1796032057255163, "dur":50, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles build/fdt/TemplateData/fullscreen-button.png" }}
+,{ "pid":12345, "tid":0, "ts":1796032057248692, "dur":6946, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796032057255644, "dur":5207248, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796032062463574, "dur":2959, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1796032057248630, "dur":7026, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057255999, "dur":247, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"../../../../../../Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport" }}
+,{ "pid":12345, "tid":1, "ts":1796032057256247, "dur":497, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"../../../../../../Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/BuildPipeline" }}
+,{ "pid":12345, "tid":1, "ts":1796032057256744, "dur":163, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport" }}
+,{ "pid":12345, "tid":1, "ts":1796032057256908, "dur":197, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/WebGLTemplates/Base/Default" }}
+,{ "pid":12345, "tid":1, "ts":1796032057257105, "dur":372, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/lib" }}
+,{ "pid":12345, "tid":1, "ts":1796032057257478, "dur":1108, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/lib/modules_development_wasm23" }}
+,{ "pid":12345, "tid":1, "ts":1796032057258587, "dur":107, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/prejs" }}
+,{ "pid":12345, "tid":1, "ts":1796032057258694, "dur":413, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/BuildPipeline" }}
+,{ "pid":12345, "tid":1, "ts":1796032057259107, "dur":2875, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/build/deploy" }}
+,{ "pid":12345, "tid":1, "ts":1796032057261983, "dur":3432, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/external/icu/icu/icu4c/source/common" }}
+,{ "pid":12345, "tid":1, "ts":1796032057265416, "dur":4106, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/external/icu/icu/icu4c/source/i18n" }}
+,{ "pid":12345, "tid":1, "ts":1796032057269522, "dur":73, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/external/icu/icu/icu4c/source/stubdata" }}
+,{ "pid":12345, "tid":1, "ts":1796032057269596, "dur":288, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/external/zlib-unity" }}
+,{ "pid":12345, "tid":1, "ts":1796032057269885, "dur":15544, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/libil2cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057285430, "dur":124, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/libil2cpp/os/ClassLibraryPAL/brotli" }}
+,{ "pid":12345, "tid":1, "ts":1796032057285555, "dur":156, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/libil2cpp/os/ClassLibraryPAL/brotli/common" }}
+,{ "pid":12345, "tid":1, "ts":1796032057285712, "dur":113, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/libil2cpp/os/ClassLibraryPAL/brotli/dec" }}
+,{ "pid":12345, "tid":1, "ts":1796032057285826, "dur":624, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/libil2cpp/os/ClassLibraryPAL/brotli/enc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057286450, "dur":51, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/libil2cpp/os/ClassLibraryPAL/brotli/include" }}
+,{ "pid":12345, "tid":1, "ts":1796032057286502, "dur":73, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/il2cpp/libil2cpp/os/ClassLibraryPAL/brotli/include/brotli" }}
+,{ "pid":12345, "tid":1, "ts":1796032057286582, "dur":115, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"Library/PlayerDataCache/WebGL1/Data" }}
+,{ "pid":12345, "tid":1, "ts":1796032057255663, "dur":31056, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057286737, "dur":2541, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"UnityLinker /Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/unitylinker_ber2.traceevents" }}
+,{ "pid":12345, "tid":1, "ts":1796032057289280, "dur":273, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"UnityLinker /Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/unitylinker_ber2.traceevents" }}
+,{ "pid":12345, "tid":1, "ts":1796032057291002, "dur":1252, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"IL2CPP_CodeGen /Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/il2cpp_conv_vs0t.traceevents" }}
+,{ "pid":12345, "tid":1, "ts":1796032057292255, "dur":927, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"IL2CPP_CodeGen /Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/il2cpp_conv_vs0t.traceevents" }}
+,{ "pid":12345, "tid":1, "ts":1796032057298143, "dur":818, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System__1.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057298964, "dur":870, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057299849, "dur":333, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057298132, "dur":2051, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/f259m4j1qhdv.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057300304, "dur":1125, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppUnresolvedIndirectCallStubs.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057301458, "dur":256, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057301717, "dur":329, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057300248, "dur":1799, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/5s6hxp6wcdt7.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057302055, "dur":69, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/5s6hxp6wcdt7.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057302233, "dur":458, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System__3.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057302715, "dur":245, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057302962, "dur":247, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057302151, "dur":1058, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/1ptentexx75t.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057303255, "dur":593, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Mono.Security.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057303850, "dur":472, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057304341, "dur":451, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057303240, "dur":1552, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/850qpg3djajz.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057304793, "dur":117, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/850qpg3djajz.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057304911, "dur":51, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/850qpg3djajz.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057305048, "dur":690, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__17.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057305740, "dur":727, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057306500, "dur":87, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057306589, "dur":609, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057304965, "dur":2234, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/ovvx7lqvp4yr.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057307667, "dur":793, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.CoreModule__1.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057308471, "dur":1005, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":1, "ts":1796032057309507, "dur":375, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057307603, "dur":2279, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/4v9a541cwx4x.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057309883, "dur":51, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/4v9a541cwx4x.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057310326, "dur":696, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057311035, "dur":456, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":1, "ts":1796032057311501, "dur":420, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057310274, "dur":1648, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/xtx72z1b8qvk.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057312600, "dur":396, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppCCTypeValuesTable.c" }}
+,{ "pid":12345, "tid":1, "ts":1796032057313079, "dur":130, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057312572, "dur":638, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/busj3f2cc4n4.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057313212, "dur":98, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/busj3f2cc4n4.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057313403, "dur":644, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.AudioModule.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057314058, "dur":579, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":1, "ts":1796032057314643, "dur":727, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057315373, "dur":298, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057313323, "dur":2349, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/gs4clnnv4yie.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057316315, "dur":250, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.PhysicsModule_CodeGen.c" }}
+,{ "pid":12345, "tid":1, "ts":1796032057316592, "dur":146, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057316286, "dur":453, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/dulku1nvkyr6.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057316740, "dur":66, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/dulku1nvkyr6.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057318260, "dur":894, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__10.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057319301, "dur":404, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057318213, "dur":1494, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/p99nwfub3ne8.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057320171, "dur":831, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System.Configuration.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057321006, "dur":287, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057321312, "dur":353, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057320144, "dur":1522, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/gsikdumcwvy2.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057321667, "dur":76, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/gsikdumcwvy2.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057322003, "dur":225, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.TextCoreTextEngineModule_CodeGen.c" }}
+,{ "pid":12345, "tid":1, "ts":1796032057322230, "dur":693, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057322952, "dur":214, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":1, "ts":1796032057323171, "dur":84, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057323257, "dur":85, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057321953, "dur":1390, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/vb1jmptoaaoo.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057323482, "dur":136, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppTypeDefinitions.c" }}
+,{ "pid":12345, "tid":1, "ts":1796032057323693, "dur":129, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057323394, "dur":429, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/r3jq6q9l28n3.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057323941, "dur":1513, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__15.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057325469, "dur":335, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":1, "ts":1796032057325809, "dur":54, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057325865, "dur":632, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057323879, "dur":2619, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/i0olc3x0jsbp.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057326499, "dur":73, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/i0olc3x0jsbp.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057327329, "dur":1107, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__4.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057328449, "dur":239, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":1, "ts":1796032057328693, "dur":273, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":1, "ts":1796032057328968, "dur":216, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057327262, "dur":1923, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/4fwrc5egtqm1.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057329345, "dur":567, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.InputLegacyModule.cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796032057329947, "dur":295, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032057329316, "dur":932, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/lu47o1hscef5.o" }}
+,{ "pid":12345, "tid":1, "ts":1796032057330280, "dur":4887070, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032062217460, "dur":96736, "ph":"X", "name": "PreprocessJS",  "args": { "detail":"Library/Bee/artifacts/WebGLfdt.loader.js" }}
+,{ "pid":12345, "tid":1, "ts":1796032062314204, "dur":49689, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032062363910, "dur":540, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"CopyFiles build/fdt/TemplateData/unity-logo-title-footer.png" }}
+,{ "pid":12345, "tid":1, "ts":1796032062364784, "dur":2742, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/unity-logo-title-footer.png" }}
+,{ "pid":12345, "tid":1, "ts":1796032062367560, "dur":247, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796032062367812, "dur":2274, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/favicon.ico" }}
+,{ "pid":12345, "tid":1, "ts":1796032062370107, "dur":92715, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057248630, "dur":7040, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057255690, "dur":1379, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057257070, "dur":1785, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057258855, "dur":1754, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057260610, "dur":1741, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057262351, "dur":1934, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057264286, "dur":1863, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057266150, "dur":797, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057266947, "dur":19914, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057286864, "dur":4139, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057291023, "dur":412, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ICallRegistrationGenerator /Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/UnityICallRegistration.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057291517, "dur":6631, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057298218, "dur":525, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__8.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057298746, "dur":1105, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":2, "ts":1796032057299856, "dur":88, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":2, "ts":1796032057299953, "dur":379, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057298161, "dur":2172, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/5mp6fqgwzwbv.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057300444, "dur":240, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/__Generated_CodeGen.c" }}
+,{ "pid":12345, "tid":2, "ts":1796032057300688, "dur":1017, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":2, "ts":1796032057301710, "dur":318, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":2, "ts":1796032057302046, "dur":269, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057300381, "dur":1935, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/8r1f6fl0xn1a.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057302317, "dur":63, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/8r1f6fl0xn1a.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057302721, "dur":511, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System.Xml.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057303255, "dur":277, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057302700, "dur":833, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/dtupaum0is4t.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057304370, "dur":159, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System_CodeGen.c" }}
+,{ "pid":12345, "tid":2, "ts":1796032057304541, "dur":291, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":2, "ts":1796032057304843, "dur":382, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057304330, "dur":896, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/kip9lqwkli3l.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057305227, "dur":59, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/kip9lqwkli3l.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057305533, "dur":923, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.ContentLoadModule_CodeGen.c" }}
+,{ "pid":12345, "tid":2, "ts":1796032057305499, "dur":1027, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/5t31uk1utcbr.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057306804, "dur":772, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppMetadataUsage.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057307609, "dur":308, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057306635, "dur":1283, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/nv6lhk1l5rfr.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057307969, "dur":1498, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.InputModule.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057309577, "dur":296, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057307952, "dur":1922, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/0cx5qvdfdbmy.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057310290, "dur":1157, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppMetadataRegistration.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057311483, "dur":765, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057310265, "dur":1984, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/180anwg40whk.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057313107, "dur":155, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.TextCoreFontEngineModule_CodeGen.c" }}
+,{ "pid":12345, "tid":2, "ts":1796032057313415, "dur":81, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057313012, "dur":485, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/1yfiwzhj7kj4.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057313498, "dur":115, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/1yfiwzhj7kj4.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057314660, "dur":1073, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__9.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057315787, "dur":366, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057314641, "dur":1514, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/q2suvzut2kne.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057316413, "dur":287, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppGenericClassTable.c" }}
+,{ "pid":12345, "tid":2, "ts":1796032057316703, "dur":312, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":2, "ts":1796032057317020, "dur":881, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":2, "ts":1796032057317923, "dur":297, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":2, "ts":1796032057318222, "dur":119, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057316350, "dur":1993, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/uszigcdhvpku.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057318466, "dur":119, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.BurstModule_CodeGen.c" }}
+,{ "pid":12345, "tid":2, "ts":1796032057318608, "dur":170, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057318399, "dur":380, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/memf77x7xd2u.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057319245, "dur":868, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.TextCoreTextEngineModule.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057320126, "dur":372, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":2, "ts":1796032057320504, "dur":777, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":2, "ts":1796032057321283, "dur":369, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057319190, "dur":2463, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/7nrw3fhl6gg2.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057321654, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/7nrw3fhl6gg2.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057321997, "dur":1153, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppCCalculateFieldValues1.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057323171, "dur":77, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":2, "ts":1796032057323250, "dur":732, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057321955, "dur":2028, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/x9ud89lmtfpo.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057323984, "dur":67, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/x9ud89lmtfpo.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057324098, "dur":887, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.JSONSerializeModule_CodeGen.c" }}
+,{ "pid":12345, "tid":2, "ts":1796032057324988, "dur":801, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":2, "ts":1796032057325824, "dur":149, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057324062, "dur":1912, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/y1mqcd56kmdp.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057326126, "dur":561, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__7.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057326690, "dur":585, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":2, "ts":1796032057327362, "dur":318, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057326079, "dur":1601, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/4e5pva0xvuuf.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057327682, "dur":51, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/4e5pva0xvuuf.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057328471, "dur":471, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.ContentLoadModule.cpp" }}
+,{ "pid":12345, "tid":2, "ts":1796032057328970, "dur":339, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":2, "ts":1796032057329311, "dur":370, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032057328445, "dur":1237, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/1hshbhwvtgp9.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057329683, "dur":84, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/1hshbhwvtgp9.o" }}
+,{ "pid":12345, "tid":2, "ts":1796032057329981, "dur":63, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/build/Data/Resources/mscorlib.dll-resources.dat" }}
+,{ "pid":12345, "tid":2, "ts":1796032057330207, "dur":4887178, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032062217387, "dur":146499, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032062363893, "dur":526, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"CopyFiles build/fdt/TemplateData/progress-bar-full-light.png" }}
+,{ "pid":12345, "tid":2, "ts":1796032062364431, "dur":53, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032062364487, "dur":194, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796032062364691, "dur":3019, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/progress-bar-full-light.png" }}
+,{ "pid":12345, "tid":2, "ts":1796032062367803, "dur":94903, "ph":"X", "name": "PreprocessJS",  "args": { "detail":"build/fdt/index.html" }}
+,{ "pid":12345, "tid":3, "ts":1796032057248650, "dur":7049, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057255709, "dur":1456, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057257165, "dur":1768, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057258933, "dur":1745, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057260678, "dur":1796, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057262475, "dur":1915, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057264390, "dur":1857, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057266248, "dur":700, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057266949, "dur":19891, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057286844, "dur":4178, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057291072, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles Temp/EditorBuildOutput/UnityLinkerToEditorData.json" }}
+,{ "pid":12345, "tid":3, "ts":1796032057291142, "dur":7067, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057298262, "dur":1129, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppInteropDataTable.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057299393, "dur":453, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":3, "ts":1796032057299851, "dur":97, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":3, "ts":1796032057299957, "dur":582, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057298211, "dur":2329, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/8qq0n84j1jsb.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057300541, "dur":74, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/8qq0n84j1jsb.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057301463, "dur":557, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Generics__1.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057302063, "dur":457, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057301437, "dur":1084, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/ezf6vseve7kn.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057302992, "dur":335, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppGenericInstDefinitions.c" }}
+,{ "pid":12345, "tid":3, "ts":1796032057303377, "dur":253, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":3, "ts":1796032057303639, "dur":666, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":3, "ts":1796032057304315, "dur":147, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057302969, "dur":1494, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/81dq1ms4rogt.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057304884, "dur":1523, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.JSONSerializeModule.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057306409, "dur":165, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":3, "ts":1796032057306699, "dur":770, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057304827, "dur":2643, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/ulip6rkbp7bi.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057307956, "dur":729, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__4.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057308687, "dur":458, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":3, "ts":1796032057309160, "dur":167, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057307932, "dur":1395, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/xbexfcr4lgqx.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057309571, "dur":676, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057310274, "dur":439, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057309504, "dur":1210, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/8fqiamfa1eby.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057311562, "dur":1285, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.CoreModule.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057312880, "dur":706, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057311498, "dur":2089, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/body21xxcu50.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057313819, "dur":792, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.TextCoreTextEngineModule__1.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057314634, "dur":277, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":3, "ts":1796032057314913, "dur":281, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057313754, "dur":1441, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/cbqw0nqf0vye.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057315538, "dur":424, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem.ForUI_CodeGen.c" }}
+,{ "pid":12345, "tid":3, "ts":1796032057315978, "dur":317, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":3, "ts":1796032057316322, "dur":181, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057315443, "dur":1061, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/oo8qa0joltae.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057316505, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/oo8qa0joltae.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057316682, "dur":929, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Generics__3.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057317633, "dur":576, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":3, "ts":1796032057318220, "dur":562, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057316582, "dur":2201, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/0m3awh9qlxdm.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057319264, "dur":1221, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System.Runtime.CompilerServices.Unsafe.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057320488, "dur":782, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":3, "ts":1796032057321293, "dur":379, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057319183, "dur":2490, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/r0vrr79rqwww.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057321675, "dur":89, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/r0vrr79rqwww.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057322019, "dur":433, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__7.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057322454, "dur":463, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":3, "ts":1796032057322942, "dur":229, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":3, "ts":1796032057323175, "dur":181, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":3, "ts":1796032057323358, "dur":711, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057321962, "dur":2108, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/bjnks3n924qj.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057324071, "dur":102, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/bjnks3n924qj.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057324948, "dur":830, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppInvokerTable.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057325807, "dur":415, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057324929, "dur":1294, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/dxg7okh0pdbf.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057326225, "dur":116, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/dxg7okh0pdbf.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057326401, "dur":589, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppCCalculateFieldValues.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057326994, "dur":317, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":3, "ts":1796032057327368, "dur":313, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057326352, "dur":1330, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/iq6xkudv142f.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057327683, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/iq6xkudv142f.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057327764, "dur":51, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/iq6xkudv142f.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057328693, "dur":587, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.IMGUIModule.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796032057329307, "dur":366, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032057328668, "dur":1006, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/xsdqyd9jl0d9.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057329675, "dur":82, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/xsdqyd9jl0d9.o" }}
+,{ "pid":12345, "tid":3, "ts":1796032057330192, "dur":69, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Assemble WebGL Data Library/Bee/artifacts/WebGL/webgl.data" }}
+,{ "pid":12345, "tid":3, "ts":1796032057330328, "dur":4887066, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032062217407, "dur":146461, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032062363882, "dur":429, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"CopyFiles build/fdt/TemplateData/unity-logo-light.png" }}
+,{ "pid":12345, "tid":3, "ts":1796032062364316, "dur":61, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032062367252, "dur":524, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796032062364707, "dur":3084, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/unity-logo-light.png" }}
+,{ "pid":12345, "tid":3, "ts":1796032062367983, "dur":94823, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057248655, "dur":7096, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057255759, "dur":1739, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057257498, "dur":1766, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057259264, "dur":1736, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057261001, "dur":1809, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057262810, "dur":1985, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057264796, "dur":1808, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057266605, "dur":20201, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057286815, "dur":77, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"WriteFile Library/Bee/artifacts/csharpactions/boot.config_7kyv.info" }}
+,{ "pid":12345, "tid":4, "ts":1796032057286924, "dur":1592, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WebGL/boot.config" }}
+,{ "pid":12345, "tid":4, "ts":1796032057288536, "dur":2472, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057291017, "dur":429, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ClassRegistrationGenerator /Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/UnityClassRegistration.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057291533, "dur":6637, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057298285, "dur":894, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.TextCoreTextEngineModule__3.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057299182, "dur":659, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057299852, "dur":86, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057299940, "dur":404, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057298179, "dur":2166, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/i6w8v6ia67lh.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057300347, "dur":102, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/i6w8v6ia67lh.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057300529, "dur":1154, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__12.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057301706, "dur":189, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057300461, "dur":1434, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/v4g0rym68z1a.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057302172, "dur":193, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Assembly-CSharp_CodeGen.c" }}
+,{ "pid":12345, "tid":4, "ts":1796032057302380, "dur":330, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":4, "ts":1796032057302715, "dur":265, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057302982, "dur":88, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057302078, "dur":992, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/34j461mcjzxt.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057303409, "dur":658, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.IMGUIModule__1.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057304078, "dur":251, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":4, "ts":1796032057304338, "dur":500, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057303324, "dur":1516, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/ax20t0lnk9rz.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057304841, "dur":68, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/ax20t0lnk9rz.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057305007, "dur":939, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__11.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057305948, "dur":529, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057306482, "dur":82, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":4, "ts":1796032057306578, "dur":633, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057304929, "dur":2283, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/lkq4270amtbr.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057307213, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/lkq4270amtbr.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057307299, "dur":625, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057307937, "dur":530, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":4, "ts":1796032057308471, "dur":667, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057309140, "dur":185, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057307277, "dur":2049, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/a98qaehp8w0x.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057309610, "dur":86, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem_CodeGen.c" }}
+,{ "pid":12345, "tid":4, "ts":1796032057309715, "dur":60, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057309525, "dur":251, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/l16woznzjlvs.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057310277, "dur":180, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Mono.Security_CodeGen.c" }}
+,{ "pid":12345, "tid":4, "ts":1796032057310465, "dur":74, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057310572, "dur":919, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":4, "ts":1796032057311501, "dur":108, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057310257, "dur":1353, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/c680od0gmg6s.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057311611, "dur":71, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/c680od0gmg6s.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057311682, "dur":50, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/c680od0gmg6s.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057311807, "dur":404, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.WebGLModule_CodeGen.c" }}
+,{ "pid":12345, "tid":4, "ts":1796032057312214, "dur":658, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057312889, "dur":229, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057311735, "dur":1384, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/jluupnzgiya0.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057313120, "dur":65, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/jluupnzgiya0.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057313252, "dur":1028, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/GenericMethods__1.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057314311, "dur":317, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057314631, "dur":290, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057313200, "dur":1722, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/zqyq45gvt874.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057315490, "dur":783, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Assembly-CSharp.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057316308, "dur":450, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057315405, "dur":1354, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/3vdubnjiyote.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057316760, "dur":59, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/3vdubnjiyote.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057317295, "dur":897, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__16.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057318216, "dur":457, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057317273, "dur":1401, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/3fs9rccymgn8.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057318676, "dur":74, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/3fs9rccymgn8.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057319198, "dur":659, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__6.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057319873, "dur":301, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":4, "ts":1796032057320180, "dur":1100, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057321283, "dur":389, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057319161, "dur":2512, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/jz11f1l0s6iw.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057321674, "dur":93, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/jz11f1l0s6iw.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057322049, "dur":108, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.InputLegacyModule_CodeGen.c" }}
+,{ "pid":12345, "tid":4, "ts":1796032057322160, "dur":734, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057322913, "dur":88, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057321969, "dur":1033, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/hwy7lh388syj.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057323326, "dur":1370, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__6.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057324698, "dur":518, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057325221, "dur":576, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":4, "ts":1796032057325806, "dur":874, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057323262, "dur":3419, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/ab337n7az293.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057327388, "dur":767, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__14.cpp" }}
+,{ "pid":12345, "tid":4, "ts":1796032057328167, "dur":518, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057328691, "dur":292, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":4, "ts":1796032057328990, "dur":358, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":4, "ts":1796032057329350, "dur":537, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032057327298, "dur":2590, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/hs44rnh2fqu9.o" }}
+,{ "pid":12345, "tid":4, "ts":1796032057330204, "dur":4887136, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032062217478, "dur":399, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/Build/fdt.wasm" }}
+,{ "pid":12345, "tid":4, "ts":1796032062217879, "dur":145995, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032062363887, "dur":484, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"CopyFiles build/fdt/TemplateData/fullscreen-button.png" }}
+,{ "pid":12345, "tid":4, "ts":1796032062364372, "dur":86, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032062364462, "dur":52, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032062364763, "dur":2821, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/fullscreen-button.png" }}
+,{ "pid":12345, "tid":4, "ts":1796032062368737, "dur":118, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796032062367650, "dur":1234, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/Build/fdt.loader.js" }}
+,{ "pid":12345, "tid":4, "ts":1796032062368887, "dur":93948, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032057248652, "dur":7083, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032057255744, "dur":1740, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032057257485, "dur":1760, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032057259246, "dur":1739, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032057260986, "dur":1783, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032057262769, "dur":1963, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032057264733, "dur":1826, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032057266560, "dur":20183, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032057286833, "dur":53914, "ph":"X", "name": "ComputeLeafInputSignature",  "args": { "detail":"Lib_WebGL_wasm Library/Bee/artifacts/WebGL/il2cpp/release_WebGL_wasm/il2cpp.a" }}
+,{ "pid":12345, "tid":5, "ts":1796032057340794, "dur":138, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Lib_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/GameAssembly.a" }}
+,{ "pid":12345, "tid":5, "ts":1796032057340973, "dur":351, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Link_WebGL_wasm Library/Bee/artifacts/WebGL/build/debug_WebGL_wasm/build.js (+wasm)" }}
+,{ "pid":12345, "tid":5, "ts":1796032057341331, "dur":57, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032062215753, "dur":653, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032057342168, "dur":4874268, "ph":"X", "name": "Link_WebGL_wasm",  "args": { "detail":"Library/Bee/artifacts/WebGL/build/debug_WebGL_wasm/build.js (+wasm)" }}
+,{ "pid":12345, "tid":5, "ts":1796032062217378, "dur":145804, "ph":"X", "name": "Merging",  "args": { "detail":"JavaScript Code Library/Bee/artifacts/WebGL/build/debug_WebGL_wasm/build.framework.js" }}
+,{ "pid":12345, "tid":5, "ts":1796032062363403, "dur":413, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/Build/fdt.framework.js" }}
+,{ "pid":12345, "tid":5, "ts":1796032062363836, "dur":510, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"CopyFiles build/fdt/TemplateData/unity-logo-dark.png" }}
+,{ "pid":12345, "tid":5, "ts":1796032062364350, "dur":123, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796032062364837, "dur":2526, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/unity-logo-dark.png" }}
+,{ "pid":12345, "tid":5, "ts":1796032062367417, "dur":2324, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/progress-bar-empty-light.png" }}
+,{ "pid":12345, "tid":5, "ts":1796032062369753, "dur":93065, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057248653, "dur":7063, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057255727, "dur":1578, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057257306, "dur":1775, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057259081, "dur":1723, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057260804, "dur":1733, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057262538, "dur":1956, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057264494, "dur":1847, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057266342, "dur":547, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057266889, "dur":19932, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057286884, "dur":4163, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057291049, "dur":7108, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057298240, "dur":1358, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.MathematicsModule.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057299607, "dur":242, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":6, "ts":1796032057299854, "dur":98, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":6, "ts":1796032057299955, "dur":499, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057298163, "dur":2292, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/sp3j1ls7946h.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057300456, "dur":74, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/sp3j1ls7946h.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057300612, "dur":385, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.IMGUIModule_CodeGen.c" }}
+,{ "pid":12345, "tid":6, "ts":1796032057300999, "dur":691, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":6, "ts":1796032057300542, "dur":1210, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/96n1n7ums55a.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057302117, "dur":835, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__1.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057302981, "dur":318, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057302047, "dur":1253, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/hko6r03liycn.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057303392, "dur":898, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.BurstModule.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057304347, "dur":630, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057303339, "dur":1639, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/mdgah49w4qzz.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057304979, "dur":87, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/mdgah49w4qzz.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057305096, "dur":1063, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__11.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057306161, "dur":426, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":6, "ts":1796032057306602, "dur":755, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057305076, "dur":2282, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/apdccp885bqr.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057308022, "dur":871, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.TextCoreTextEngineModule__2.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057308910, "dur":586, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":6, "ts":1796032057309498, "dur":556, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057307943, "dur":2112, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/xqtkgx4c3jay.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057310359, "dur":177, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System.Xml_CodeGen.c" }}
+,{ "pid":12345, "tid":6, "ts":1796032057310612, "dur":419, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":6, "ts":1796032057311037, "dur":485, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":6, "ts":1796032057311524, "dur":98, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057310280, "dur":1343, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/prol8e580dsq.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057311624, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/prol8e580dsq.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057311743, "dur":814, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/GenericMethods.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057312577, "dur":307, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":6, "ts":1796032057312896, "dur":835, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057311698, "dur":2034, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/sy1nir4eg0p0.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057314328, "dur":932, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System__2.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057315282, "dur":463, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":6, "ts":1796032057315754, "dur":315, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057314291, "dur":1779, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/0h9x2dyyt5oe.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057316475, "dur":532, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057317020, "dur":867, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":6, "ts":1796032057317904, "dur":331, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057316339, "dur":1897, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/80qcm8eocpu6.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057318238, "dur":70, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/80qcm8eocpu6.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057318354, "dur":564, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System.Core.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057318920, "dur":284, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":6, "ts":1796032057319307, "dur":438, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057318329, "dur":1417, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/fpynwkqfs6sc.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057320206, "dur":1054, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Generics.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057321289, "dur":364, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057320164, "dur":1489, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/xpmdacni2fj2.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057321965, "dur":708, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/__Generated.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057322676, "dur":241, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":6, "ts":1796032057322945, "dur":215, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":6, "ts":1796032057323165, "dur":101, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":6, "ts":1796032057323269, "dur":601, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057321943, "dur":1928, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/863wqhj3ut6u.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057323872, "dur":96, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/863wqhj3ut6u.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057324021, "dur":1179, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppCCalculateTypeValues.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057325225, "dur":244, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":6, "ts":1796032057325471, "dur":244, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057323978, "dur":1738, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/kajaknv5orap.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057325910, "dur":319, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System.Runtime.CompilerServices.Unsafe_CodeGen.c" }}
+,{ "pid":12345, "tid":6, "ts":1796032057326344, "dur":93, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057325846, "dur":592, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/n6w4cfobe1tf.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057327356, "dur":1305, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.U2DRuntimeModule.cpp" }}
+,{ "pid":12345, "tid":6, "ts":1796032057328688, "dur":181, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057327266, "dur":1604, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/xfhetxqxqe21.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057329333, "dur":146, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppGenericMethodPointerTable.c" }}
+,{ "pid":12345, "tid":6, "ts":1796032057329501, "dur":58, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057329299, "dur":260, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/u3kl0iha7o8d.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057329974, "dur":300, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib_CodeGen.c" }}
+,{ "pid":12345, "tid":6, "ts":1796032057330291, "dur":51, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032057329924, "dur":419, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/6ifho6wobpau.o" }}
+,{ "pid":12345, "tid":6, "ts":1796032057330375, "dur":4887003, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032062217380, "dur":146471, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032062363861, "dur":504, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"PreprocessJS build/fdt/TemplateData/style.css" }}
+,{ "pid":12345, "tid":6, "ts":1796032062364366, "dur":90, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032062364461, "dur":260, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796032062365114, "dur":96107, "ph":"X", "name": "PreprocessJS",  "args": { "detail":"build/fdt/TemplateData/style.css" }}
+,{ "pid":12345, "tid":6, "ts":1796032062461241, "dur":1630, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057248669, "dur":7096, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057255775, "dur":1758, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057257533, "dur":1766, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057259299, "dur":1665, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057260964, "dur":1761, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057262726, "dur":1966, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057264692, "dur":1822, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057266515, "dur":20239, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057286853, "dur":4175, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057291030, "dur":7133, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057298276, "dur":1551, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.CoreModule__2.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057299853, "dur":297, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057298172, "dur":1979, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/pbdzkegazlgh.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057300279, "dur":663, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.Scripting.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057300944, "dur":1091, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057302051, "dur":460, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057300209, "dur":2303, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/3z9te8fu7n2b.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057303020, "dur":589, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.ScriptingModule.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057303634, "dur":677, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057304313, "dur":381, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057302972, "dur":1724, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/tdpo9nezvtct.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057304697, "dur":70, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/tdpo9nezvtct.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057304964, "dur":514, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.TextRenderingModule.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057305490, "dur":701, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":7, "ts":1796032057306195, "dur":288, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057306485, "dur":371, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057304852, "dur":2005, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/54omwhyx5o3i.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057306858, "dur":71, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/54omwhyx5o3i.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057306995, "dur":189, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.ScriptingModule_CodeGen.c" }}
+,{ "pid":12345, "tid":7, "ts":1796032057307191, "dur":78, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057307289, "dur":295, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":7, "ts":1796032057307596, "dur":93, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057306947, "dur":743, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/lcutn3yte8vr.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057308008, "dur":1123, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.TextCoreFontEngineModule.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057309155, "dur":166, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057307946, "dur":1376, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/hq4fuxdfja3y.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057309542, "dur":476, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__2.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057310037, "dur":238, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057310292, "dur":433, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057309500, "dur":1226, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/boqsfnw8eqxy.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057311504, "dur":624, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__13.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057312131, "dur":728, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057312901, "dur":835, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057311476, "dur":2261, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/wc1gce34c2iq.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057313738, "dur":85, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/wc1gce34c2iq.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057314358, "dur":544, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__3.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057314915, "dur":524, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":7, "ts":1796032057315522, "dur":268, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057315793, "dur":403, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057314306, "dur":1891, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/cwa9z2c7isee.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057316441, "dur":1434, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__9.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057317892, "dur":307, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":7, "ts":1796032057318204, "dur":50, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057318256, "dur":435, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057316353, "dur":2339, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/heuwnmg48gem.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057318693, "dur":79, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/heuwnmg48gem.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057319223, "dur":189, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine_CodeGen.c" }}
+,{ "pid":12345, "tid":7, "ts":1796032057319423, "dur":70, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":7, "ts":1796032057319526, "dur":80, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057319173, "dur":434, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/s1thyu499xww.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057320232, "dur":549, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.InputForUIModule_CodeGen.c" }}
+,{ "pid":12345, "tid":7, "ts":1796032057320784, "dur":504, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057321304, "dur":61, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057320135, "dur":1231, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/bu9yx1xzpnw2.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057321473, "dur":455, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__2.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057321958, "dur":294, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057321427, "dur":826, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/is8mcgkkm0t2.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057322967, "dur":269, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.Scripting_CodeGen.c" }}
+,{ "pid":12345, "tid":7, "ts":1796032057323266, "dur":88, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057322911, "dur":445, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/30txxa0x9thj.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057323357, "dur":76, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/30txxa0x9thj.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057323540, "dur":747, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppCodeRegistration.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057324289, "dur":918, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057325222, "dur":239, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057325463, "dur":166, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057323445, "dur":2185, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/z88ppmmfctu3.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057325881, "dur":188, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.TextRenderingModule_CodeGen.c" }}
+,{ "pid":12345, "tid":7, "ts":1796032057326089, "dur":114, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057325825, "dur":379, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/pp9bekpnykff.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057326324, "dur":916, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__1.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057327255, "dur":50, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":7, "ts":1796032057327360, "dur":320, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057326260, "dur":1421, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/q8m4zdibc2lf.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057327682, "dur":62, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/q8m4zdibc2lf.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057327745, "dur":55, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/q8m4zdibc2lf.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057328723, "dur":317, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.MathematicsModule_CodeGen.c" }}
+,{ "pid":12345, "tid":7, "ts":1796032057329062, "dur":253, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057329333, "dur":94, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057328687, "dur":741, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/86otmhi6yo1d.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057329429, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/86otmhi6yo1d.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057329518, "dur":665, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__5.cpp" }}
+,{ "pid":12345, "tid":7, "ts":1796032057330208, "dur":77, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":7, "ts":1796032057330287, "dur":191, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032057329496, "dur":983, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/irhlvl51o41g.o" }}
+,{ "pid":12345, "tid":7, "ts":1796032057330501, "dur":4886856, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032062217360, "dur":146479, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032062363848, "dur":546, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"CopyFiles build/fdt/TemplateData/progress-bar-full-dark.png" }}
+,{ "pid":12345, "tid":7, "ts":1796032062364395, "dur":84, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032062364483, "dur":86, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796032062364694, "dur":2687, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/progress-bar-full-dark.png" }}
+,{ "pid":12345, "tid":7, "ts":1796032062367427, "dur":2253, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/webmemd-icon.png" }}
+,{ "pid":12345, "tid":7, "ts":1796032062369698, "dur":93113, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057248690, "dur":7091, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057255784, "dur":1762, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057257546, "dur":1777, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057259323, "dur":1706, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057261030, "dur":1804, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057262834, "dur":1975, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057264809, "dur":1785, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057266594, "dur":20178, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057286872, "dur":4170, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057291045, "dur":7140, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057298310, "dur":167, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.AudioModule_CodeGen.c" }}
+,{ "pid":12345, "tid":8, "ts":1796032057298502, "dur":63, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057298202, "dur":364, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/c6dvdz8p268h.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057299637, "dur":291, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.InputModule_CodeGen.c" }}
+,{ "pid":12345, "tid":8, "ts":1796032057299953, "dur":122, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057299618, "dur":458, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/w6mhxrqrfrbb.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057300148, "dur":1062, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem__10.cpp" }}
+,{ "pid":12345, "tid":8, "ts":1796032057301212, "dur":485, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057301709, "dur":283, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057300131, "dur":1863, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/kc6niskcirub.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057302205, "dur":248, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System.Configuration_CodeGen.c" }}
+,{ "pid":12345, "tid":8, "ts":1796032057302456, "dur":261, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057302722, "dur":258, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":8, "ts":1796032057302985, "dur":279, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057303267, "dur":56, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057302076, "dur":1247, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/sa29q8cigben.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057303324, "dur":68, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/sa29q8cigben.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057304317, "dur":492, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__3.cpp" }}
+,{ "pid":12345, "tid":8, "ts":1796032057304835, "dur":578, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057304299, "dur":1115, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/37bbspyhpo5l.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057306188, "dur":367, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppGenericAdjustorThunkTable.c" }}
+,{ "pid":12345, "tid":8, "ts":1796032057306612, "dur":235, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057306167, "dur":681, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/awcf47ere1yr.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057306849, "dur":81, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/awcf47ere1yr.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057307037, "dur":220, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.U2DRuntimeModule_CodeGen.c" }}
+,{ "pid":12345, "tid":8, "ts":1796032057307279, "dur":140, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057306981, "dur":439, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/lj7da8cft58x.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057307645, "dur":601, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.WebGLModule.cpp" }}
+,{ "pid":12345, "tid":8, "ts":1796032057308249, "dur":663, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057308920, "dur":238, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":8, "ts":1796032057309163, "dur":324, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057309490, "dur":385, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057307609, "dur":2267, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/3fg0wadhglnx.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057309877, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/3fg0wadhglnx.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057310296, "dur":511, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__5.cpp" }}
+,{ "pid":12345, "tid":8, "ts":1796032057310816, "dur":671, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":8, "ts":1796032057311494, "dur":509, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057310271, "dur":1733, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/pvzfsetdweyk.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057312012, "dur":76, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/pvzfsetdweyk.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057312943, "dur":783, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.PhysicsModule.cpp" }}
+,{ "pid":12345, "tid":8, "ts":1796032057313751, "dur":301, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057312886, "dur":1167, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/tlutlth8mkx4.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057314644, "dur":729, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/System.Core_CodeGen.c" }}
+,{ "pid":12345, "tid":8, "ts":1796032057315427, "dur":455, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057315930, "dur":59, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057314620, "dur":1370, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/f2fhtu21vqye.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057316367, "dur":884, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Generics__2.cpp" }}
+,{ "pid":12345, "tid":8, "ts":1796032057317254, "dur":663, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057317921, "dur":297, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":8, "ts":1796032057318230, "dur":458, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057316319, "dur":2370, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/zejub2sshvw6.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057318690, "dur":83, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/zejub2sshvw6.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057318773, "dur":51, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/zejub2sshvw6.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057319297, "dur":190, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppCCFieldValuesTable.c" }}
+,{ "pid":12345, "tid":8, "ts":1796032057319530, "dur":337, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057319196, "dur":723, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/rxa6j10vn9rw.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057320290, "dur":424, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/mscorlib__8.cpp" }}
+,{ "pid":12345, "tid":8, "ts":1796032057320718, "dur":569, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057321303, "dur":370, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057320200, "dur":1474, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/wyq87c265s22.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057321675, "dur":94, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/wyq87c265s22.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057322033, "dur":846, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.InputForUIModule.cpp" }}
+,{ "pid":12345, "tid":8, "ts":1796032057322912, "dur":224, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057321966, "dur":1171, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/zrs9zbtzw0fj.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057323182, "dur":168, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/UnityEngine.CoreModule_CodeGen.c" }}
+,{ "pid":12345, "tid":8, "ts":1796032057323452, "dur":162, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057323165, "dur":450, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/3axte5hgtoqj.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057323616, "dur":67, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/3axte5hgtoqj.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057323740, "dur":1181, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Il2CppReversePInvokeWrapperTable.cpp" }}
+,{ "pid":12345, "tid":8, "ts":1796032057324934, "dur":284, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":8, "ts":1796032057325224, "dur":580, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057325806, "dur":697, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057323695, "dur":2809, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/y3pycugh7p6p.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057326505, "dur":64, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/y3pycugh7p6p.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057327271, "dur":565, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/Bee/artifacts/WebGL/il2cppOutput/cpp/Unity.InputSystem.ForUI.cpp" }}
+,{ "pid":12345, "tid":8, "ts":1796032057327839, "dur":839, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057328689, "dur":272, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emar" }}
+,{ "pid":12345, "tid":8, "ts":1796032057328965, "dur":327, "ph":"X", "name": "ScanImplicitDeps",  "args": { "detail":"/Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/emscripten/emcc" }}
+,{ "pid":12345, "tid":8, "ts":1796032057329294, "dur":385, "ph":"X", "name": "ImplicitDepsSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032057327250, "dur":2430, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/wp1pkbs6j9b1.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057329681, "dur":85, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"C_WebGL_wasm Library/Bee/artifacts/WebGL/GameAssembly/release_WebGL_wasm/wp1pkbs6j9b1.o" }}
+,{ "pid":12345, "tid":8, "ts":1796032057330288, "dur":4887080, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032062217370, "dur":146476, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032062363853, "dur":505, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"CopyFiles build/fdt/TemplateData/MemoryProfiler.png" }}
+,{ "pid":12345, "tid":8, "ts":1796032062364360, "dur":121, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032062364485, "dur":123, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796032062364708, "dur":2204, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/MemoryProfiler.png" }}
+,{ "pid":12345, "tid":8, "ts":1796032062367042, "dur":2032, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/fdt/TemplateData/progress-bar-empty-dark.png" }}
+,{ "pid":12345, "tid":8, "ts":1796032062369091, "dur":93763, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796032062471542, "dur":1601, "ph":"X", "name": "ProfilerWriteOutput" }
+,

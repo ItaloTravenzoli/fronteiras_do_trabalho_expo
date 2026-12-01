@@ -10,6 +10,7 @@ namespace Fronteiras {
         [TextArea(2,6)] public string descricao;
         public MediaKind tipo;
         public Texture2D imagem;
+        [Tooltip("Imagem da legenda expositiva; deixe vazia se ainda não disponível.")] public Texture2D imagemLegenda;
         [Tooltip("URL HTTP(S) ou caminho relativo ao index.html para áudio/vídeo. Links externos exigem URL HTTP(S).") ] public string url;
         [Min(0)] public float larguraImagem;
         [Min(0)] public float alturaImagem;

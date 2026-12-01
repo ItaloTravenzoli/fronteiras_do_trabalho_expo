@@ -38,10 +38,6 @@ void RegisterAllStrippedInternalCalls()
 		void Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_MemCpy();
 		Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_MemCpy();
 
-		//System.Void Unity.Collections.LowLevel.Unsafe.UnsafeUtility::MemCpyStride(System.Void*,System.Int32,System.Void*,System.Int32,System.Int32,System.Int32)
-		void Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_MemCpyStride();
-		Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_MemCpyStride();
-
 		//System.Void Unity.Collections.LowLevel.Unsafe.UnsafeUtility::MemMove(System.Void*,System.Void*,System.Int64)
 		void Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_MemMove();
 		Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_MemMove();
@@ -665,10 +661,6 @@ void RegisterAllStrippedInternalCalls()
 		//System.IntPtr UnityEngine.Font::GetDefault_Injected()
 		void Register_UnityEngine_Font_GetDefault_Injected();
 		Register_UnityEngine_Font_GetDefault_Injected();
-
-		//System.IntPtr UnityEngine.Font::get_material_Injected(System.IntPtr)
-		void Register_UnityEngine_Font_get_material_Injected();
-		Register_UnityEngine_Font_get_material_Injected();
 
 		//System.String[] UnityEngine.Font::GetOSFallbacks()
 		void Register_UnityEngine_Font_GetOSFallbacks();
@@ -1526,10 +1518,6 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Renderer_SetMaterial_Injected();
 		Register_UnityEngine_Renderer_SetMaterial_Injected();
 
-		//System.Void UnityEngine.Renderer::get_localBounds_Injected(System.IntPtr,UnityEngine.Bounds&)
-		void Register_UnityEngine_Renderer_get_localBounds_Injected();
-		Register_UnityEngine_Renderer_get_localBounds_Injected();
-
 	//End Registrations for type : UnityEngine.Renderer
 
 	//Start Registrations for type : UnityEngine.Rendering.GraphicsSettings
@@ -1567,14 +1555,6 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_RenderTexture_get_width_Injected();
 
 	//End Registrations for type : UnityEngine.RenderTexture
-
-	//Start Registrations for type : UnityEngine.Resources
-
-		//System.IntPtr UnityEngine.Resources::GetBuiltinResource_Injected(System.Type,UnityEngine.Bindings.ManagedSpanWrapper&)
-		void Register_UnityEngine_Resources_GetBuiltinResource_Injected();
-		Register_UnityEngine_Resources_GetBuiltinResource_Injected();
-
-	//End Registrations for type : UnityEngine.Resources
 
 	//Start Registrations for type : UnityEngine.ResourcesAPIInternal
 
@@ -1930,10 +1910,6 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_TextCore_Text_TextGenerationInfo_Create();
 		Register_UnityEngine_TextCore_Text_TextGenerationInfo_Create();
 
-		//System.Single UnityEngine.TextCore.Text.TextGenerationInfo::GetLineHeight(System.IntPtr,System.Int32)
-		void Register_UnityEngine_TextCore_Text_TextGenerationInfo_GetLineHeight();
-		Register_UnityEngine_TextCore_Text_TextGenerationInfo_GetLineHeight();
-
 		//System.Void UnityEngine.TextCore.Text.TextGenerationInfo::Destroy(System.IntPtr)
 		void Register_UnityEngine_TextCore_Text_TextGenerationInfo_Destroy();
 		Register_UnityEngine_TextCore_Text_TextGenerationInfo_Destroy();
@@ -1941,22 +1917,6 @@ void RegisterAllStrippedInternalCalls()
 	//End Registrations for type : UnityEngine.TextCore.Text.TextGenerationInfo
 
 	//Start Registrations for type : UnityEngine.TextCore.Text.TextLib
-
-		//System.Boolean UnityEngine.TextCore.Text.TextLib::IsMainDirectionRTL(System.IntPtr)
-		void Register_UnityEngine_TextCore_Text_TextLib_IsMainDirectionRTL();
-		Register_UnityEngine_TextCore_Text_TextLib_IsMainDirectionRTL();
-
-		//System.Boolean UnityEngine.TextCore.Text.TextLib::TryLoadICUData_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
-		void Register_UnityEngine_TextCore_Text_TextLib_TryLoadICUData_Injected();
-		Register_UnityEngine_TextCore_Text_TextLib_TryLoadICUData_Injected();
-
-		//System.Int32 UnityEngine.TextCore.Text.TextLib::FindIntersectingLink_Injected(UnityEngine.Vector2&,System.IntPtr)
-		void Register_UnityEngine_TextCore_Text_TextLib_FindIntersectingLink_Injected();
-		Register_UnityEngine_TextCore_Text_TextLib_FindIntersectingLink_Injected();
-
-		//System.Int32 UnityEngine.TextCore.Text.TextLib::GetCharacterCount(System.IntPtr)
-		void Register_UnityEngine_TextCore_Text_TextLib_GetCharacterCount();
-		Register_UnityEngine_TextCore_Text_TextLib_GetCharacterCount();
 
 		//System.IntPtr UnityEngine.TextCore.Text.TextLib::GetInstance_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_TextCore_Text_TextLib_GetInstance_Injected();
@@ -1990,29 +1950,13 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_TextCore_Text_TextSelectionService_GetCursorIndexNoValidation();
 		Register_UnityEngine_TextCore_Text_TextSelectionService_GetCursorIndexNoValidation();
 
-		//System.Int32 UnityEngine.TextCore.Text.TextSelectionService::GetCursorLogicalIndexFromPosition_Injected(System.IntPtr,UnityEngine.Vector2&)
-		void Register_UnityEngine_TextCore_Text_TextSelectionService_GetCursorLogicalIndexFromPosition_Injected();
-		Register_UnityEngine_TextCore_Text_TextSelectionService_GetCursorLogicalIndexFromPosition_Injected();
-
-		//System.Int32 UnityEngine.TextCore.Text.TextSelectionService::GetLineNumber(System.IntPtr,System.Int32)
-		void Register_UnityEngine_TextCore_Text_TextSelectionService_GetLineNumber();
-		Register_UnityEngine_TextCore_Text_TextSelectionService_GetLineNumber();
-
 		//System.Int32 UnityEngine.TextCore.Text.TextSelectionService::GetSelectIndexNoValidation(System.IntPtr)
 		void Register_UnityEngine_TextCore_Text_TextSelectionService_GetSelectIndexNoValidation();
 		Register_UnityEngine_TextCore_Text_TextSelectionService_GetSelectIndexNoValidation();
 
-		//System.Single UnityEngine.TextCore.Text.TextSelectionService::GetCharacterHeightFromIndex(System.IntPtr,System.Int32)
-		void Register_UnityEngine_TextCore_Text_TextSelectionService_GetCharacterHeightFromIndex();
-		Register_UnityEngine_TextCore_Text_TextSelectionService_GetCharacterHeightFromIndex();
-
 		//System.Void UnityEngine.TextCore.Text.TextSelectionService::GetCursorPositionFromLogicalIndex_Injected(System.IntPtr,System.Int32,UnityEngine.Vector2&)
 		void Register_UnityEngine_TextCore_Text_TextSelectionService_GetCursorPositionFromLogicalIndex_Injected();
 		Register_UnityEngine_TextCore_Text_TextSelectionService_GetCursorPositionFromLogicalIndex_Injected();
-
-		//System.Void UnityEngine.TextCore.Text.TextSelectionService::GetHighlightRectangles_Injected(System.IntPtr,System.Int32,System.Int32,UnityEngine.Bindings.BlittableArrayWrapper&)
-		void Register_UnityEngine_TextCore_Text_TextSelectionService_GetHighlightRectangles_Injected();
-		Register_UnityEngine_TextCore_Text_TextSelectionService_GetHighlightRectangles_Injected();
 
 	//End Registrations for type : UnityEngine.TextCore.Text.TextSelectionService
 
@@ -2031,42 +1975,6 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_TextCore_Text_TextSettings_UpdateFallbacks_Injected();
 
 	//End Registrations for type : UnityEngine.TextCore.Text.TextSettings
-
-	//Start Registrations for type : UnityEngine.TextMesh
-
-		//System.IntPtr UnityEngine.TextMesh::get_font_Injected(System.IntPtr)
-		void Register_UnityEngine_TextMesh_get_font_Injected();
-		Register_UnityEngine_TextMesh_get_font_Injected();
-
-		//System.Void UnityEngine.TextMesh::set_alignment_Injected(System.IntPtr,UnityEngine.TextAlignment)
-		void Register_UnityEngine_TextMesh_set_alignment_Injected();
-		Register_UnityEngine_TextMesh_set_alignment_Injected();
-
-		//System.Void UnityEngine.TextMesh::set_anchor_Injected(System.IntPtr,UnityEngine.TextAnchor)
-		void Register_UnityEngine_TextMesh_set_anchor_Injected();
-		Register_UnityEngine_TextMesh_set_anchor_Injected();
-
-		//System.Void UnityEngine.TextMesh::set_characterSize_Injected(System.IntPtr,System.Single)
-		void Register_UnityEngine_TextMesh_set_characterSize_Injected();
-		Register_UnityEngine_TextMesh_set_characterSize_Injected();
-
-		//System.Void UnityEngine.TextMesh::set_color_Injected(System.IntPtr,UnityEngine.Color&)
-		void Register_UnityEngine_TextMesh_set_color_Injected();
-		Register_UnityEngine_TextMesh_set_color_Injected();
-
-		//System.Void UnityEngine.TextMesh::set_fontSize_Injected(System.IntPtr,System.Int32)
-		void Register_UnityEngine_TextMesh_set_fontSize_Injected();
-		Register_UnityEngine_TextMesh_set_fontSize_Injected();
-
-		//System.Void UnityEngine.TextMesh::set_font_Injected(System.IntPtr,System.IntPtr)
-		void Register_UnityEngine_TextMesh_set_font_Injected();
-		Register_UnityEngine_TextMesh_set_font_Injected();
-
-		//System.Void UnityEngine.TextMesh::set_text_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
-		void Register_UnityEngine_TextMesh_set_text_Injected();
-		Register_UnityEngine_TextMesh_set_text_Injected();
-
-	//End Registrations for type : UnityEngine.TextMesh
 
 	//Start Registrations for type : UnityEngine.Texture
 

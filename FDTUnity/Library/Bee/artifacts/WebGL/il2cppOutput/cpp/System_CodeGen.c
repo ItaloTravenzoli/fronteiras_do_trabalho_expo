@@ -673,7 +673,7 @@ extern void WebRequestModuleElementCollection__ctor_m62C156D78336B2E37EA6F10D477
 extern void DiagnosticsConfigurationHandler__ctor_mDFB0000E6218840F66D21BB6C9BF3F647CCBC5A3 (void);
 extern void DiagnosticsConfigurationHandler_Create_mF21B1CC68B87DE078690B2B493FCDC5F728CBAAB (void);
 extern void ThrowStub_ThrowNotSupportedException_m14168B43936EF78B7B8AC08BD815254DAA1D9FA2 (void);
-static Il2CppMethodPointer s_methodPointers[726] = 
+static Il2CppMethodPointer s_methodPointers[724] = 
 {
 	OidLookup_ToOid_m084AE2948BA1D784EAC148B97B6D5EF94F0D58B0,
 	OidLookup_ShouldUseCache_mAF605BA00A22EA400B99D24286837F6904C84ED0,
@@ -1341,8 +1341,6 @@ static Il2CppMethodPointer s_methodPointers[726] =
 	NULL,
 	NULL,
 	NULL,
-	NULL,
-	NULL,
 	IPAddress_get_IsIPv4_m912994B89DDE21F85E4FE40381CDFF1688BE3F38,
 	IPAddress_get_IsIPv6_m957F80A11C7E40C2CCAE554F12AA547E387B6884,
 	IPAddress_get_PrivateAddress_mE1CD072F1E7BDF981FD71CBD984F5FD2A2EC6399,
@@ -1415,7 +1413,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_System_CodeGenModule;
 const Il2CppCodeGenModule g_System_CodeGenModule = 
 {
 	"System.dll",
-	726,
+	724,
 	s_methodPointers,
 	3,
 	s_adjustorThunks,

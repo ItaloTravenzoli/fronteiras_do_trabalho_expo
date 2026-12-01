@@ -10,9 +10,6 @@ struct EmbeddedAttribute_tCD3E328886ECEF7E49CA58033CE357FC6CF8DB5E;
 struct RefSafetyRulesAttribute_tA5C35F570F4ABDEBBDB906B161B582E45F4FAA61;
 struct String_t;
 
-IL2CPP_EXTERN_C const RuntimeMethod* EmbeddedAttribute__ctor_mC4EDF62147C791AF784065F1A51DA60B11E1EDCB_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* RefSafetyRulesAttribute__ctor_m0DACD79FAEA63C47FD2722C2857620CD4FA1DD9D_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* WebGLInput_set_captureAllKeyboardInput_mCBE25E3233AD6F542AC7B7B2463609E3BE172B74_RuntimeMethod_var;
 
 
 IL2CPP_EXTERN_C_BEGIN
@@ -93,13 +90,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Attribute__ctor_m79ED1BF1EE36D1E417BA89A
 #endif
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mC4EDF62147C791AF784065F1A51DA60B11E1EDCB (EmbeddedAttribute_tCD3E328886ECEF7E49CA58033CE357FC6CF8DB5E* __this, const RuntimeMethod* method) 
 {
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EmbeddedAttribute__ctor_mC4EDF62147C791AF784065F1A51DA60B11E1EDCB_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	StackTraceSentry _stackTraceSentry(EmbeddedAttribute__ctor_mC4EDF62147C791AF784065F1A51DA60B11E1EDCB_RuntimeMethod_var);
 	{
 		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
 		return;
@@ -115,13 +105,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mC4EDF62147C791A
 #endif
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m0DACD79FAEA63C47FD2722C2857620CD4FA1DD9D (RefSafetyRulesAttribute_tA5C35F570F4ABDEBBDB906B161B582E45F4FAA61* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RefSafetyRulesAttribute__ctor_m0DACD79FAEA63C47FD2722C2857620CD4FA1DD9D_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	StackTraceSentry _stackTraceSentry(RefSafetyRulesAttribute__ctor_m0DACD79FAEA63C47FD2722C2857620CD4FA1DD9D_RuntimeMethod_var);
 	{
 		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
 		int32_t L_0 = ___0_p;
@@ -139,13 +122,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m0DACD79FA
 #endif
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLInput_set_captureAllKeyboardInput_mCBE25E3233AD6F542AC7B7B2463609E3BE172B74 (bool ___0_value, const RuntimeMethod* method) 
 {
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WebGLInput_set_captureAllKeyboardInput_mCBE25E3233AD6F542AC7B7B2463609E3BE172B74_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	StackTraceSentry _stackTraceSentry(WebGLInput_set_captureAllKeyboardInput_mCBE25E3233AD6F542AC7B7B2463609E3BE172B74_RuntimeMethod_var);
 	typedef void (*WebGLInput_set_captureAllKeyboardInput_mCBE25E3233AD6F542AC7B7B2463609E3BE172B74_ftn) (bool);
 	static WebGLInput_set_captureAllKeyboardInput_mCBE25E3233AD6F542AC7B7B2463609E3BE172B74_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)

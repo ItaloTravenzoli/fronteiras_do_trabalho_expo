@@ -16,11 +16,11 @@ Importe imagens arrastando-as para Assets. Áudio e vídeos são arquivos extern
 - 30 m úteis, 8 m de sombra em cada extremidade, largura 8 m, altura 3,4 m (46 m totais).
 - 10 módulos iguais à esquerda, separados por 1 m, exceto 5–6 (mesma artista) e 9.1–9.2 (mesma artista), com 0,4 m. À direita, seis módulos iguais; 2 m entre 12 e 11.1 e 0,4 m entre as peças 11.1–11.5. Margens de 0,6 m. Intervalos medidos entre módulos; imagens menores podem aumentar os vãos visuais.
 - Loop bidirecional por reposicionamento nas sombras, preservando posição lateral e orientação; câmera a 1,65 m, caminhada a 1,8 m/s.
-- Iluminação contínua simulada por shader (Built-in Render Pipeline), duas faixas lineares no teto, paredes brancas, piso e teto cinza-escuros. TextMesh e interface IMGUI, sem TextMeshPro. Navegação pelo pacote Input System 1.20.1 (InputActionMap e EnhancedTouch).
+- Iluminação contínua simulada por shader (Built-in Render Pipeline), duas faixas lineares no teto, paredes brancas, piso e teto cinza-escuros. Legendas gráficas em PNG e interface IMGUI, sem TextMeshPro. Navegação pelo pacote Input System 1.20.1 (InputActionMap e EnhancedTouch).
 
 ## Iluminação contínua e paredes brancas
 - Retorno ao shader da versão anterior aos spots: iluminação uniforme na área expositiva e escurecimento gradual nas duas extremidades. As duas faixas do teto são elementos visuais, não luzes físicas.
-- Paredes com material branco; piso e teto conservam as cores cinza-escuras da versão anterior. Legendas em cinza muito escuro para contraste com o fundo branco. As imagens continuam sem alteração de cor na área expositiva.
+- Paredes com material branco; piso e teto conservam as cores cinza-escuras da versão anterior. Legendas gráficas fornecidas pelo usuário. As imagens continuam sem alteração de cor na área expositiva.
 - Não há Spot Lights, iluminação dinâmica nem necessidade de gerar lightmaps. A ferramenta de bake foi removida.
 - Para atualizar uma cena já gerada, use Fronteiras > Gerar ou atualizar geometria e salve. Recomenda-se extrair este ZIP em uma pasta nova para evitar misturar assets de versões anteriores.
 
@@ -63,3 +63,13 @@ Recomenda-se MP4 com H.264/AAC e Fast Start, MP3 com MIME audio/mpeg, MP4 com vi
 - Para atualizar um projeto já configurado, prefira copiar os scripts, shader e manifest (mescle o manifest se houver dependências extras), preserve os ProjectSettings locais e selecione Both manualmente. Regenere a geometria.
 - Na compilação Web, preserve os parâmetros que resolveram o erro anterior (Full With Stacktrace, Managed Stripping Level Minimal, se necessários). O perfil Web efetivo deve usar Both.
 - Este ZIP não inclui a compilação Web nem os arquivos de mídia ainda não fornecidos. A migração foi verificada estaticamente, não executada no Unity.
+
+## Legendas gráficas
+- 15 PNGs originais vinculados aos respectivos quadros; a obra 12 (Anna Flávia Augusto) ainda não possui imagem de legenda. Não há texto substituto na parede.
+- No Inspector do GalleryLayout: larguraLegenda = 0,50 m, alturaLegenda = 0,38 m, distanciaLegenda = 0,05 m entre bordas. Cada legenda é um Quad centrado no eixo X local da obra e situado no mesmo plano da imagem principal, com escala (0.5, 0.38, 1).
+- A posição Y local é -h/2 - distanciaLegenda - alturaLegenda/2, sendo h a altura real do suporte principal após ajuste de proporção.
+- A correspondência foi conferida pelo texto das imagens: 07.png = Mydzé (ID 8); 08.png = Dafne (ID 9.1); 09.png = Penélope Bloom (ID 9.2). Os demais correspondem aos IDs, desconsiderando zeros iniciais. A obra 7 continua excluída.
+- As grafias/créditos das legendas originais foram preservados, sem modificar os metadados anteriores dos players.
+- Para adicionar a legenda 12: importe o PNG em Assets/Legendas, selecione a configuração da galeria, expanda Obras, localize ID 12, atribua Imagem Legenda e selecione Fronteiras > Gerar ou atualizar geometria.
+- Para atualizar uma cópia existente do projeto preservando configurações locais: copie Assets/Legendas (incluindo .meta), GalleryArtwork.cs, GalleryLayout.cs e atribua as imagens no Inspector conforme MapaLegendas.csv, depois regenere.
+- O ZIP contém cena com referências serializadas, gerada no Editor ou em execução pelo GalleryLayout. A compilação Unity não foi realizada neste ambiente.

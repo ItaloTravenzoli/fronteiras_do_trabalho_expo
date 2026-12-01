@@ -1,0 +1,55 @@
+-------------------------------------------------------------------------------
+Build Report - Content Size Statistics
+Note: this shows uncompressed sizes.  Actual sizes may be smaller because of Unity Archive compression.
+Serialized File count                      3
+Resource file count                        0
+Object count                             885
+Serialized Files                     262.1 mb	 100.0%
+Serialized Files Headers              27.1 kb	   0.0%
+Resource data (Texture,Audio...)       0.0 bytes	   0.0%
+Total build size                     262.1 mb
+
+Largest Types:
+   261.5 mb	  99.8% Texture2D
+
+Largest Assets:
+    11.3 mb	   4.3% Assets/Obras/obra_1.png
+    11.3 mb	   4.3% Assets/Obras/obra_8.png
+    11.3 mb	   4.3% Assets/Obras/obra_11_5.png
+    11.3 mb	   4.3% Assets/Obras/obra_11_2.png
+    11.3 mb	   4.3% Assets/Obras/obra_11_3.png
+    11.3 mb	   4.3% Assets/Obras/obra_11_4.png
+    11.3 mb	   4.3% Assets/Obras/obra_11_1.png
+     9.0 mb	   3.4% Assets/Obras/obra_5.png
+     9.0 mb	   3.4% Assets/Obras/obra_12.png
+     9.0 mb	   3.4% Assets/Obras/obra_6.png
+     8.0 mb	   3.0% Assets/Decalques/decalque 1.png
+     8.0 mb	   3.0% Assets/Decalques/decalque 2.png
+     8.0 mb	   3.0% Assets/Decalques/decalque 4.png
+     8.0 mb	   3.0% Assets/Decalques/decalque 6.png
+     8.0 mb	   3.0% Assets/Decalques/decalque 9.png
+     8.0 mb	   3.0% Assets/Decalques/decalque 5.png
+     8.0 mb	   3.0% Assets/Decalques/decalque 3.png
+     8.0 mb	   3.0% Assets/Decalques/decalque 10.png
+     8.0 mb	   3.0% Assets/Decalques/decalque 8.png
+     4.0 mb	   1.5% Assets/Legendas/legenda_11_4.png
+     4.0 mb	   1.5% Assets/Legendas/legenda_1.png
+     4.0 mb	   1.5% Assets/Legendas/legenda_2.png
+     4.0 mb	   1.5% Assets/Legendas/legenda_4.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_11_1.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_11_2.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_5.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_8.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_9_2.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_9_1.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_11_5.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_6.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_3.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_10.png
+     3.9 mb	   1.5% Assets/Legendas/legenda_11_3.png
+     3.5 mb	   1.3% Assets/Obras/obra_9_1.png
+     3.5 mb	   1.3% Assets/Obras/obra_4.png
+     3.5 mb	   1.3% Assets/Obras/obra_9_2.png
+     3.5 mb	   1.3% Assets/Obras/obra_10.png
+     2.7 mb	   1.0% Assets/Legendas/TextoDeParede.png
+-------------------------------------------------------------------------------

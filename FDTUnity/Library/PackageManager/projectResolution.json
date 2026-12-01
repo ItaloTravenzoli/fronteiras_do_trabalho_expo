@@ -9,6 +9,25 @@
     "/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/BuiltInPackagesCombined.sha1"
   ],
   "outputs": {
+    "com.unity.2d.sprite@1.0.0": {
+      "name": "com.unity.2d.sprite",
+      "displayName": "2D Sprite",
+      "resolvedPath": "/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/PackageCache/com.unity.2d.sprite@752945c75a6f",
+      "fingerprint": "752945c75a6f582fe9c61947f5abc1d0e29a7348",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.inputsystem@1.20.1": {
+      "name": "com.unity.inputsystem",
+      "displayName": "Input System",
+      "resolvedPath": "/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/PackageCache/com.unity.inputsystem@2436e68c60c4",
+      "fingerprint": "2436e68c60c469edbccef8f6b3c319b9441f4675",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "1.20.1",
+      "source": "registry",
+      "testable": false
+    },
     "com.unity.modules.audio@1.0.0": {
       "name": "com.unity.modules.audio",
       "displayName": "Audio",
@@ -47,16 +66,6 @@
       "resolvedPath": "/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/PackageCache/com.unity.modules.unitywebrequest",
       "version": "1.0.0",
       "source": "builtin",
-      "testable": false
-    },
-    "com.unity.inputsystem@1.20.1": {
-      "name": "com.unity.inputsystem",
-      "displayName": "Input System",
-      "resolvedPath": "/Volumes/APFS/__DOCS/GitHub/fronteiras_do_trabalho_expo/FDTUnity/Library/PackageCache/com.unity.inputsystem@2436e68c60c4",
-      "fingerprint": "2436e68c60c469edbccef8f6b3c319b9441f4675",
-      "editorCompatibility": "6000.0.0a1",
-      "version": "1.20.1",
-      "source": "registry",
       "testable": false
     },
     "com.unity.modules.uielements@1.0.0": {

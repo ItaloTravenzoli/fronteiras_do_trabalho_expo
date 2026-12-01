@@ -15,6 +15,10 @@ namespace Fronteiras {
         [Min(0)] public float intervaloMesmoAutor=.4f;
         [Min(.8f)] public float centroObra=1.5f;
         [Min(.3f)] public float alturaObra=1.35f;
+        [Header("Legendas em imagem (metros)")]
+        [Min(.01f)] public float larguraLegenda=.5f;
+        [Min(.01f)] public float alturaLegenda=.38f;
+        [Min(0)] public float distanciaLegenda=.05f;
         [Header("Navegação")]
         [Min(.2f)] public float velocidade=1.8f;
         [Range(1,2)] public float alturaOlhos=1.65f;
@@ -57,6 +61,7 @@ namespace Fronteiras {
         public string ValidateLayout() {
             if(ModuloEsquerdo<.6f || ModuloDireito<.6f) return "Comprimento insuficiente para os intervalos configurados (módulo mínimo: 0,60 m).";
             if(centroObra+alturaObra/2>altura-.2f || centroObra-alturaObra/2<.45f) return "A altura das obras não cabe na parede ou não deixa espaço para as legendas.";
+            if(centroObra-alturaObra/2-distanciaLegenda-alturaLegenda<0) return "As legendas ultrapassam o piso.";
             if(alturaOlhos>altura-.3f || sombra<4 || largura<3) return "Dimensões incompatíveis com o visitante ou as zonas de sombra.";
             return null;
         }
@@ -125,26 +130,13 @@ namespace Fronteiras {
             Color tint=data.imagem!=null?Color.white:data.tipo==MediaKind.Audio?new Color(.55f,.39f,.18f):data.tipo==MediaKind.Video?new Color(.23f,.36f,.51f):new Color(.37f,.37f,.38f);
             var mat=MaterialFor("Obra_"+data.id.Replace('.','_'),tint,data.imagem,factory);
             Primitive(PrimitiveType.Quad,"Imagem / capa",root,new Vector3(0,0,-.031f),new Vector3(w*.985f,h*.985f,1),mat);
-            if(data.imagem==null) Label(root,(data.tipo==MediaKind.Audio?"ÁUDIO":data.tipo==MediaKind.Video?"VÍDEO":"OBRA"),new Vector3(0,0,-.039f),.095f,Color.white,TextAnchor.MiddleCenter);
-            string title=string.IsNullOrWhiteSpace(data.titulo)?"Obra a definir":data.titulo;
-            // Títulos completos, sem numeração. Quebra de linha e ajuste à largura do módulo.
-            int maxChars=Mathf.Max(22,Mathf.FloorToInt(module/.055f));
-            string legenda=Wrap(title,maxChars)+(string.IsNullOrWhiteSpace(data.autor)?"":"\n"+Wrap(data.autor,maxChars));
-            if(data.tipo!=MediaKind.Imagem) legenda+="\n"+(data.tipo==MediaKind.Audio?"[Ouvir obra]":data.tipo==MediaKind.Video?"[Assistir à obra]":"[Acessar obra]");
-            var label=Label(root,legenda,new Vector3(0,-h/2-.12f,-.04f),.041f,new Color(.10f,.10f,.10f),TextAnchor.UpperCenter);
-            Vector3 bounds=label.GetComponent<MeshRenderer>().localBounds.size;
-            float scale=Mathf.Min(1,Mathf.Min((module-.08f)/Mathf.Max(.001f,bounds.x),.54f/Mathf.Max(.001f,bounds.y)));
-            label.transform.localScale=Vector3.one*scale;
-        }
-        static string Wrap(string s,int max){
-            if(string.IsNullOrWhiteSpace(s))return "";
-            var lines=new System.Collections.Generic.List<string>(); string line="";
-            foreach(string word in s.Split(new[]{' '},StringSplitOptions.RemoveEmptyEntries)){
-                if(line.Length>0 && line.Length+1+word.Length>max){lines.Add(line);line="";}
-                line+=(line.Length==0?"":" ")+word;
+            // Legenda gráfica: largura/altura absolutas, centralizada no eixo X local.
+            // A borda superior fica exatamente distanciaLegenda abaixo da borda inferior do suporte.
+            if(data.imagemLegenda!=null) {
+                var caption=MaterialFor("Legenda_"+data.id.Replace('.','_'),Color.white,data.imagemLegenda,factory);
+                var pos=new Vector3(0,-h/2-distanciaLegenda-alturaLegenda/2,-.031f);
+                Primitive(PrimitiveType.Quad,"Legenda / imagem",root,pos,new Vector3(larguraLegenda,alturaLegenda,1),caption);
             }
-            if(line.Length>0)lines.Add(line);return string.Join("\n",lines);
         }
-        static GameObject Label(Transform pai,string texto,Vector3 pos,float size,Color cor,TextAnchor anchor){ var t=Node("Legenda",pai,pos); var tm=t.gameObject.AddComponent<TextMesh>(); tm.font=Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"); if(tm.font!=null)t.GetComponent<MeshRenderer>().sharedMaterial=tm.font.material;tm.text=texto;tm.fontSize=64;tm.characterSize=size*10;tm.anchor=anchor;tm.alignment=TextAlignment.Center;tm.color=cor;return t.gameObject; }
     }
 }

@@ -827,17 +827,7 @@
         "dependencies": [
           {
             "name": "Font",
-            "scenes": [
-              "Assets/Scenes/Galeria.unity"
-            ],
-            "dependencyType": 0,
-            "icon": null
-          },
-          {
-            "name": "TextMesh",
-            "scenes": [
-              "Assets/Scenes/Galeria.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
